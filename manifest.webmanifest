@@ -1,0 +1,25 @@
+{
+  "name": "TSR Trauma Grave Cabueñes",
+  "short_name": "TSR Trauma",
+  "description": "Calculadora TSR del Protocolo de Atención Urgente al Trauma Grave del Hospital Universitario de Cabueñes",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eef4fb",
+  "theme_color": "#123a7a",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+# Webapp móvil TSR Trauma Grave Cabueñes
+
+## Archivos incluidos
+- index.html: aplicación principal.
+- manifest.webmanifest: configuración PWA.
+- service-worker.js: caché/offline tras la primera carga.
+- icon-192.png e icon-512.png: iconos.
+
+## Requisito clave
+Debe publicarse en una URL HTTPS. No debe abrirse como archivo adjunto .html desde WhatsApp, Gmail, Drive o Archivos, porque iOS y algunos Android bloquean o limitan JavaScript y PWA en archivos locales.
+
+Ejemplos válidos: intranet hospitalaria con HTTPS, SharePoint configurado como página web, servidor corporativo, GitHub Pages, Netlify, Vercel o Cloudflare Pages.
+
+## Cómo publicarla
+1. Crear una carpeta en el servidor o plataforma web.
+2. Subir todos los archivos incluidos en este ZIP a la misma carpeta.
+3. Comprobar que la URL abre index.html.
+4. Probar desde móvil usando la URL HTTPS.
+5. Compartir la URL, no el archivo HTML.
+
+## iPhone / iPad
+1. Abrir la URL en Safari, no en WhatsApp/Gmail/Outlook/Drive.
+2. Pulsar Compartir.
+3. Seleccionar Añadir a pantalla de inicio.
+4. Confirmar.
+5. Abrirla desde el icono creado.
+
+## Android
+1. Abrir la URL en Chrome.
+2. Pulsar Instalar app si aparece.
+3. Si no aparece: menú ⋮ > Instalar app o Añadir a pantalla de inicio.
+4. Abrirla desde el icono creado.
+
+## Validación rápida
+Caso 1: Glasgow 15, TAS 120, FR 18 -> TSR = 12 -> No trauma severo.
+Caso 2: Glasgow 8, TAS 70, FR 35 -> TSR = 7 -> TRAUMA SEVERO.
+
+## Criterio aplicado
+TSR = Glasgow + TAS + frecuencia respiratoria. Trauma severo: TSR < 11.
