@@ -1,39 +1,31 @@
-# Webapp móvil TSR Trauma Grave Cabueñes
+WEBAPP MÓVIL TSR TRAUMA GRAVE CABUEÑES
 
-## Archivos incluidos
-- index.html: aplicación principal.
-- manifest.webmanifest: configuración PWA.
-- service-worker.js: caché/offline tras la primera carga.
-- icon-192.png e icon-512.png: iconos.
+CORRECCIÓN APLICADA:
+En la tabla de puntuaciones, Glasgow con 0 puntos aparece como 3, no como 0–3.
+La escala de Glasgow admite valores de 3 a 15.
 
-## Requisito clave
-Debe publicarse en una URL HTTPS. No debe abrirse como archivo adjunto .html desde WhatsApp, Gmail, Drive o Archivos, porque iOS y algunos Android bloquean o limitan JavaScript y PWA en archivos locales.
+ARCHIVOS:
+- index.html
+- manifest.webmanifest
+- service-worker.js
+- icon-192.png
+- icon-512.png
 
-Ejemplos válidos: intranet hospitalaria con HTTPS, SharePoint configurado como página web, servidor corporativo, GitHub Pages, Netlify, Vercel o Cloudflare Pages.
+PARA QUE FUNCIONE:
+1. Descomprimir este ZIP.
+2. Subir TODOS los archivos a una misma carpeta de una web HTTPS.
+3. Compartir la URL, no el archivo HTML.
 
-## Cómo publicarla
-1. Crear una carpeta en el servidor o plataforma web.
-2. Subir todos los archivos incluidos en este ZIP a la misma carpeta.
-3. Comprobar que la URL abre index.html.
-4. Probar desde móvil usando la URL HTTPS.
-5. Compartir la URL, no el archivo HTML.
+IPHONE:
+1. Abrir la URL en Safari.
+2. Pulsar compartir.
+3. Elegir “Añadir a pantalla de inicio”.
 
-## iPhone / iPad
-1. Abrir la URL en Safari, no en WhatsApp/Gmail/Outlook/Drive.
-2. Pulsar Compartir.
-3. Seleccionar Añadir a pantalla de inicio.
-4. Confirmar.
-5. Abrirla desde el icono creado.
-
-## Android
+ANDROID:
 1. Abrir la URL en Chrome.
-2. Pulsar Instalar app si aparece.
-3. Si no aparece: menú ⋮ > Instalar app o Añadir a pantalla de inicio.
-4. Abrirla desde el icono creado.
+2. Pulsar “Instalar app” o menú ⋮ → “Añadir a pantalla de inicio”.
 
-## Validación rápida
-Caso 1: Glasgow 15, TAS 120, FR 18 -> TSR = 12 -> No trauma severo.
-Caso 2: Glasgow 8, TAS 70, FR 35 -> TSR = 7 -> TRAUMA SEVERO.
-
-## Criterio aplicado
-TSR = Glasgow + TAS + frecuencia respiratoria. Trauma severo: TSR < 11.
+VALIDACIÓN:
+Glasgow 15 + TAS 120 + FR 18 = TSR 12.
+Glasgow 3 + TAS 0 + FR 0 = TSR 0.
+Criterio: TSR < 11 = trauma severo.
